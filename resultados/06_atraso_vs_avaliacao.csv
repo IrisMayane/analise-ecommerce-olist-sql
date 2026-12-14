@@ -1,0 +1,6 @@
+faixa_atraso,pedidos,nota_media,notas_ruins_pct
+1. No prazo ou antes,89443,4.29,9.2
+2. Atraso de 1 a 3 dias,1852,3.29,32.2
+3. Atraso de 4 a 7 dias,1748,2.11,67.6
+4. Atraso de 8 a 14 dias,1446,1.67,80.1
+5. Atraso de mais de 14 dias,1335,1.73,78.2

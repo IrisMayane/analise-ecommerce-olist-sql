@@ -1,0 +1,5 @@
+# Dados brutos e banco gerado (baixe da fonte original, ver README)
+dados/*.csv
+*.db
+__pycache__/
+.DS_Store
